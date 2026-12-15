@@ -248,3 +248,8 @@ MIT License - feel free to use this in your own projects!
 
 Senior Supply Chain and Data Science consultant with international experience working on Logistics and Transportation operations.
 For consulting or advising on analytics and sustainable supply chain transformation, feel free to contact me via [Logigreen Consulting](https://logi-green.com) or [LinkedIn](https://linkedin.com/in/samir-saci)
+
+## Go further
+
+- **Test what you learned:** the [Supply Science App](https://supply-science.com/?utm_source=github&utm_medium=readme&utm_campaign=mcp-webscraper) has quizzes and video lessons on supply chain analytics, free and in the browser.
+- **100+ case studies with their source code:** [samirsaci.com](https://www.samirsaci.com/?utm_source=github&utm_medium=readme&utm_campaign=mcp-webscraper)
